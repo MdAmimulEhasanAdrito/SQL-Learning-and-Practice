@@ -26,8 +26,8 @@ This folder contains my beginner-level SQL learning materials, practice queries,
 
 ## Practice Environment
 
-- **Database:** MySQL and PostgreSQL
-- **Tools:** MySQL Workbench and pgAdmin 4
+- **Database:** MySQL 
+- **Tools:** MySQL Workbench 
 - **Language:** SQL
 
 ## Folder Contents
