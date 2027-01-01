@@ -1,5 +1,5 @@
 # SQL-Learning-and-Practice
-# SQL Learning & Practice
+
 
 A structured repository documenting my journey of learning and practicing SQL, from beginner to advanced concepts.
 
