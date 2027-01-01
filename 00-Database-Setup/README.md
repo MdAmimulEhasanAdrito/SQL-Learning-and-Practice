@@ -10,7 +10,7 @@ The purpose is to prepare sample databases and tables that will be used througho
 The following database systems are included in my learning process:
 
 - **MySQL**
-- **PostgreSQL**
+
 
 ## Folder Contents
 
