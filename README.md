@@ -38,9 +38,7 @@ This repository contains my SQL practice queries, exercises, notes, and practica
 
 ## Tools & Technologies
 
-- PostgreSQL
 - MySQL
-- pgAdmin
 - Git & GitHub
 
 ## Repository Structure
